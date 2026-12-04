@@ -12,7 +12,7 @@
 "   variables  #6D8FA2
 "   functions  #6F8F52
 "   syntax     #8E163E (with #4C1327 / #A82143 range accents)
-"   comments   #C2B2AD
+"   comments   #8C7873
 
 
 hi clear
@@ -71,8 +71,8 @@ hi Whitespace    guifg=#D8AAB6 ctermfg=181
 hi Conceal       guifg=#B7798A ctermfg=132
 
 " Syntax: only variables, functions, and comments leave the cherry range
-hi Comment        guifg=#C2B2AD ctermfg=145
-hi SpecialComment guifg=#C2B2AD ctermfg=145
+hi Comment        guifg=#8C7873 ctermfg=244
+hi SpecialComment guifg=#8C7873 ctermfg=244
 
 hi Identifier    guifg=#6D8FA2 ctermfg=67
 hi Function      guifg=#6F8F52 ctermfg=65

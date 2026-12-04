@@ -68,7 +68,7 @@
     "terminal.ansiMagenta": "#8E163E",
     "terminal.ansiCyan": "#6D8FA2",
     "terminal.ansiWhite": "#F8F2F3",
-    "terminal.ansiBrightBlack": "#C2B2AD",
+    "terminal.ansiBrightBlack": "#8C7873",
     "terminal.ansiBrightRed": "#A82143",
     "terminal.ansiBrightGreen": "#6F8F52",
     "terminal.ansiBrightYellow": "#F08BAA",
@@ -109,7 +109,7 @@
     {
       "name": "Comments",
       "scope": ["comment", "punctuation.definition.comment"],
-      "settings": { "foreground": "#C2B2AD", "fontStyle": "bold" }
+      "settings": { "foreground": "#8C7873", "fontStyle": "bold" }
     },
     {
       "name": "Variables and parameters",
@@ -143,7 +143,7 @@
     "property": { "foreground": "#6D8FA2", "fontStyle": "bold" },
     "function": { "foreground": "#6F8F52", "fontStyle": "bold" },
     "method": { "foreground": "#6F8F52", "fontStyle": "bold" },
-    "comment": { "foreground": "#C2B2AD", "fontStyle": "bold" },
+    "comment": { "foreground": "#8C7873", "fontStyle": "bold" },
     "class": { "foreground": "#8E163E", "fontStyle": "bold" },
     "struct": { "foreground": "#8E163E", "fontStyle": "bold" },
     "namespace": { "foreground": "#8E163E", "fontStyle": "bold" },

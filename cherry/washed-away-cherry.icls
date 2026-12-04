@@ -61,13 +61,13 @@
       <value><option name="FOREGROUND" value="6f8f52"/></value>
     </option>
     <option name="DEFAULT_LINE_COMMENT">
-      <value><option name="FOREGROUND" value="c2b2ad"/></value>
+      <value><option name="FOREGROUND" value="8c7873"/></value>
     </option>
     <option name="DEFAULT_BLOCK_COMMENT">
-      <value><option name="FOREGROUND" value="c2b2ad"/></value>
+      <value><option name="FOREGROUND" value="8c7873"/></value>
     </option>
     <option name="DEFAULT_DOC_COMMENT">
-      <value><option name="FOREGROUND" value="c2b2ad"/></value>
+      <value><option name="FOREGROUND" value="8c7873"/></value>
     </option>
     <option name="DEFAULT_KEYWORD">
       <value><option name="FOREGROUND" value="8e163e"/></value>

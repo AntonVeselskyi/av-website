@@ -29,7 +29,7 @@
                 <Item Name="Line Number" Foreground="0x008A79B7" Background="0x02000000"/>
 
                 <!-- Language syntax -->
-                <Item Name="Comment" Foreground="0x00ADB2C2" Background="0x02000000"/>
+                <Item Name="Comment" Foreground="0x0073788C" Background="0x02000000"/>
                 <Item Name="String" Foreground="0x003E168E" Background="0x02000000"/>
                 <Item Name="Character" Foreground="0x003E168E" Background="0x02000000"/>
                 <Item Name="Number" Foreground="0x003E168E" Background="0x02000000"/>
@@ -58,7 +58,7 @@
             </Category>
             <Category GUID="{E0187991-B458-4F7E-8CA9-42C9A573B56C}">
               <Items>
-                <Item Name="Comment" Foreground="0x00ADB2C2" Background="0x02000000"/>
+                <Item Name="Comment" Foreground="0x0073788C" Background="0x02000000"/>
               </Items>
             </Category>
           </Categories>
