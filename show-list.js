@@ -144,6 +144,10 @@ const showMasterList = [
   { name: "X-Men: Evolution",               tier: "S",   category: "cartoon",      watched_year: 2008, score: 0,  comment: ``,                                                                                     tmdb_id: 668    },
   { name: "Rooster",                        tier: "C",   category: "sitcom",       watched_year: 2026, score: 0,  comment: ``,                                                                                     tmdb_id: 254953 },
   { name: "The Afterparty",                 tier: "B",   category: "sitcom",       watched_year: 2026, score: 0,  comment: ``,                                                                                     tmdb_id: 106454 },
+  { name: "Don't F**k with Cats: Hunting an Internet Killer", tier: "B", category: "documentary", watched_year: 2026, score: 0, comment: ``, tmdb_id: 96129 },
   { name: "Dark Matter",                    tier: "B",   category: "live-action",  watched_year: 2026, score: 0,  comment: ``,                                                                                     tmdb_id: 196322 },
   { name: "The Pitt",                       tier: "A",   category: "live-action",  watched_year: 2026, score: 0,  comment: ``,                                                                                     tmdb_id: 250307 },
+  { name: "The Rehearsal",                  tier: "A",   category: "documentary",  watched_year: 2026, score: 0,  comment: ``,                                                                                     tmdb_id: 204284 },
+  { name: "Nathan for You",                 tier: "B",   category: "documentary",  watched_year: 2026, score: 0,  comment: ``,                                                                                     tmdb_id: 58957  },
+  { name: "Cunk on Cinema",                 tier: "C",   category: "documentary",  watched_year: 2026, score: 0,  comment: ``,                                                                                     tmdb_id: 335981 },
 ];
